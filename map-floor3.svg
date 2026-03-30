@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect class="map-bg" x="0" y="0" width="800" height="1200" />
+  
+  <!-- Outer Building Outline -->
+  <rect class="map-corridor" x="20" y="20" width="760" height="1160" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4" />
+
+  <!-- Center Corridor -->
+  <rect x="340" y="80" width="120" height="1040" fill="#eaeff2" />
+
+  <!-- LEFT SIDE ROOMS -->
+  <g id="library">
+    <rect class="room" x="40" y="80" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="library" x="190" y="150">Library</text>
+  </g>
+  
+  <g id="digital-library">
+    <rect class="room" x="40" y="240" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="digital-library" x="190" y="310">Digital Library</text>
+  </g>
+
+  <g id="research-lab">
+    <rect class="room" x="40" y="400" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="research-lab" x="190" y="470">Research Lab</text>
+  </g>
+
+  <g id="innovation-hub">
+    <rect class="room" x="40" y="560" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="innovation-hub" x="190" y="630">Innovation Hub</text>
+  </g>
+
+  <!-- RIGHT SIDE ROOMS -->
+  <g id="placement-cell">
+    <rect class="room" x="460" y="80" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="placement-cell" x="610" y="150">Placement Cell</text>
+  </g>
+
+  <g id="training-hall">
+    <rect class="room" x="460" y="240" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="training-hall" x="610" y="310">Training Hall</text>
+  </g>
+
+  <!-- Large Auditorium -->
+  <g id="auditorium">
+    <rect class="room" x="460" y="400" width="300" height="310" rx="8" />
+    <text class="room-label" data-for="auditorium" x="610" y="555">Auditorium</text>
+  </g>
+
+  <!-- Stairs Box -->
+  <g id="stairs-f3">
+    <rect class="room" x="300" y="1060" width="200" height="80" rx="10" fill="#f1f5f9" />
+    <text class="room-label" data-for="stairs-f3" x="400" y="1105">Stairs</text>
+  </g>
+</svg>

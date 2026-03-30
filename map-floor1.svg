@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect class="map-bg" x="0" y="0" width="800" height="1200" />
+  
+  <!-- Outer Building Outline -->
+  <rect class="map-corridor" x="20" y="20" width="760" height="1160" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4" />
+
+  <!-- Center Corridor -->
+  <rect x="340" y="80" width="120" height="1040" fill="#eaeff2" />
+
+  <!-- LEFT SIDE ROOMS -->
+  <g id="class-a">
+    <rect class="room" x="40" y="80" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="class-a" x="190" y="150">Class A</text>
+  </g>
+  
+  <g id="class-b">
+    <rect class="room" x="40" y="240" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="class-b" x="190" y="310">Class B</text>
+  </g>
+
+  <g id="class-c">
+    <rect class="room" x="40" y="400" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="class-c" x="190" y="470">Class C</text>
+  </g>
+
+  <g id="class-d">
+    <rect class="room" x="40" y="560" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="class-d" x="190" y="630">Class D</text>
+  </g>
+
+  <g id="class-e">
+    <rect class="room" x="40" y="720" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="class-e" x="190" y="790">Class E</text>
+  </g>
+
+  <g id="class-f">
+    <rect class="room" x="40" y="880" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="class-f" x="190" y="950">Class F</text>
+  </g>
+
+  <!-- RIGHT SIDE ROOMS -->
+  <g id="seminar-hall">
+    <rect class="room" x="460" y="80" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="seminar-hall" x="610" y="150">Seminar Hall</text>
+  </g>
+
+  <g id="staff-room">
+    <rect class="room" x="460" y="240" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="staff-room" x="610" y="310">Staff Room</text>
+  </g>
+
+  <g id="department-office">
+    <rect class="room" x="460" y="400" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="department-office" x="610" y="470">Department Office</text>
+  </g>
+
+  <g id="smart-classroom">
+    <rect class="room" x="460" y="560" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="smart-classroom" x="610" y="630">Smart Classroom</text>
+  </g>
+
+  <g id="tutorial-room">
+    <rect class="room" x="460" y="720" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="tutorial-room" x="610" y="790">Tutorial Room</text>
+  </g>
+
+  <g id="mini-conference">
+    <rect class="room" x="460" y="880" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="mini-conference" x="610" y="950">Mini Conference Room</text>
+  </g>
+
+  <!-- Stairs Box -->
+  <g id="stairs-f1">
+    <rect class="room" x="300" y="1060" width="200" height="80" rx="10" fill="#f1f5f9" />
+    <text class="room-label" data-for="stairs-f1" x="400" y="1105">Stairs</text>
+  </g>
+</svg>

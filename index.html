@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>iROUTE | Smart Campus Navigation</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Use Phosphor Icons for beautiful simple icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+
+  <!-- Loading Splash Screen -->
+  <div id="splash-screen" class="splash-screen">
+    <div class="splash-content">
+      <div class="logo-container">
+        <!-- We use an inline SVG logo for the splash to be highly performant and clean -->
+        <svg fill="none" class="brand-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" stroke="#8B0000" stroke-width="8" />
+          <path d="M50 20 L50 80 M30 50 L70 50" stroke="#8B0000" stroke-width="8" stroke-linecap="round" />
+          <circle cx="50" cy="50" r="10" fill="#8B0000" />
+        </svg>
+      </div>
+      <h1 class="splash-title">iROUTE</h1>
+      <p class="splash-subtitle">Welcome to iROUTE</p>
+      <div class="spinner"></div>
+    </div>
+  </div>
+
+  <!-- Main App Container -->
+  <div id="app" class="app-container hidden">
+
+    <!-- Top Header & Search -->
+    <header class="app-header">
+      <div class="header-top">
+        <h2 class="app-title">Explore Your Campus</h2>
+        <div class="indicator-badge">
+          <i class="ph-fill ph-map-pin"></i> You are at Entrance
+        </div>
+      </div>
+      <div class="search-bar">
+        <i class="ph ph-magnifying-glass"></i>
+        <input type="text" id="search-input" placeholder="Find room, lab, office...">
+        <button id="search-btn"><i class="ph ph-arrow-right"></i></button>
+      </div>
+
+      <!-- Quick Action Buttons -->
+      <div class="quick-actions">
+        <button class="action-btn" onclick="app.resetView()"><i class="ph ph-map"></i> View Map</button>
+        <button class="action-btn"><i class="ph ph-navigation-arrow"></i> Find Location</button>
+        <button class="action-btn primary"><i class="ph ph-path"></i> Start Navigation</button>
+      </div>
+    </header>
+
+    <!-- Map Viewer Area -->
+    <main class="map-area">
+      <!-- Floor Switcher -->
+      <div class="floor-tabs">
+        <button class="floor-btn active" data-floor="ground">Ground</button>
+        <button class="floor-btn" data-floor="floor1">Floor 1</button>
+        <button class="floor-btn" data-floor="floor2">Floor 2</button>
+        <button class="floor-btn" data-floor="floor3">Floor 3</button>
+      </div>
+
+      <!-- Instruction Overlay -->
+      <div id="instruction-overlay" class="instruction-overlay">
+        Tap a room to view. Double tap to navigate.
+      </div>
+
+      <!-- Map Container (Pannable/Zoomable) -->
+      <div id="map-container" class="map-container">
+        <!-- SVG will be dynamically injected here via JS -->
+        <div class="map-loader">
+          <div class="spinner dark"></div>
+        </div>
+      </div>
+
+      <!-- Floating Room Info Card -->
+      <div id="room-card" class="room-card hidden">
+        <div class="card-header">
+          <h3 id="room-title">Room Name</h3>
+          <button id="close-card" class="close-btn"><i class="ph ph-x"></i></button>
+        </div>
+        <p id="room-desc" class="room-desc">Department / Info</p>
+        <div class="card-actions">
+          <button id="nav-to-btn" class="nav-btn"><i class="ph ph-navigation-arrow"></i> Navigate Here</button>
+        </div>
+      </div>
+
+      <!-- Navigation Steps Overlay -->
+      <div id="nav-steps" class="nav-steps hidden">
+        <div class="steps-header">
+          <h3><i class="ph ph-path"></i> Navigation Route</h3>
+          <button id="end-nav-btn" class="end-btn">End</button>
+        </div>
+        <ul id="steps-list" class="steps-list">
+          <!-- Steps will be populated here -->
+        </ul>
+      </div>
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav class="bottom-nav">
+      <a href="#" class="nav-item active" data-tab="home">
+        <i class="ph ph-house"></i>
+        <span>Home</span>
+      </a>
+      <a href="#" class="nav-item" data-tab="map">
+        <i class="ph ph-map-trifold"></i>
+        <span>Map</span>
+      </a>
+      <a href="#" class="nav-item" data-tab="navigate">
+        <i class="ph ph-navigation-arrow"></i>
+        <span>Navigate</span>
+      </a>
+      <a href="#" class="nav-item" data-tab="floors">
+        <i class="ph ph-stack"></i>
+        <span>Floors</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Zoom Controls (Floating) -->
+  <div class="zoom-controls">
+    <button id="zoom-in"><i class="ph ph-plus"></i></button>
+    <button id="zoom-out"><i class="ph ph-minus"></i></button>
+    <button id="zoom-reset"><i class="ph ph-arrows-in"></i></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

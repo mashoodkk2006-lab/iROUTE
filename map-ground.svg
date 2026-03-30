@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect class="map-bg" x="0" y="0" width="800" height="1200" />
+  
+  <!-- Outer Building Outline -->
+  <rect class="map-corridor" x="20" y="20" width="760" height="1160" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4" />
+
+  <!-- Center Corridor Path logic visually -->
+  <rect x="340" y="80" width="120" height="1040" fill="#eaeff2" />
+
+  <!-- LEFT SIDE ROOMS -->
+  <!-- Office -->
+  <g id="office">
+    <rect class="room" x="40" y="80" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="office" x="190" y="150">Office</text>
+    <text class="room-sublabel" x="190" y="170">Administration</text>
+  </g>
+  
+  <!-- Principal Room -->
+  <g id="principal-room">
+    <rect class="room" x="40" y="240" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="principal-room" x="190" y="310">Principal Room</text>
+  </g>
+
+  <!-- Vice Principal Room -->
+  <g id="vice-principal-room">
+    <rect class="room" x="40" y="400" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="vice-principal-room" x="190" y="470">Vice Principal Room</text>
+  </g>
+
+  <!-- Exam Cell -->
+  <g id="exam-cell">
+    <rect class="room" x="40" y="560" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="exam-cell" x="190" y="630">Exam Cell</text>
+    <text class="room-sublabel" x="190" y="650">Confidential Area</text>
+  </g>
+
+  <!-- IQAC Room -->
+  <g id="iqac-room">
+    <rect class="room" x="40" y="720" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="iqac-room" x="190" y="790">IQAC Room</text>
+  </g>
+
+  <!-- Gents Toilet -->
+  <g id="gents-toilet">
+    <rect class="room" x="40" y="880" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="gents-toilet" x="190" y="950">Gents Toilet</text>
+    <text class="room-sublabel" x="190" y="970">Restroom</text>
+  </g>
+
+  <!-- RIGHT SIDE ROOMS -->
+  <!-- Reception -->
+  <g id="reception">
+    <rect class="room" x="460" y="80" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="reception" x="610" y="150">Reception</text>
+    <text class="room-sublabel" x="610" y="170">Info Desk</text>
+  </g>
+
+  <!-- Waiting Area -->
+  <g id="waiting-area">
+    <rect class="room" x="460" y="240" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="waiting-area" x="610" y="310">Waiting Area</text>
+  </g>
+
+  <!-- NSS Cell -->
+  <g id="nss-cell">
+    <rect class="room" x="460" y="400" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="nss-cell" x="610" y="470">NSS Cell</text>
+  </g>
+
+  <!-- Women Cell -->
+  <g id="women-cell">
+    <rect class="room" x="460" y="560" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="women-cell" x="610" y="630">Women Cell</text>
+  </g>
+
+  <!-- Student Grievance Cell -->
+  <g id="student-grievance-cell">
+    <rect class="room" x="460" y="720" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="student-grievance-cell" x="610" y="790">Student Grievance Cell</text>
+  </g>
+
+  <!-- Girls Toilet (opposite Gents) -->
+  <g id="girls-toilet">
+    <rect class="room" x="460" y="880" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="girls-toilet" x="610" y="950">Girls Toilet</text>
+    <text class="room-sublabel" x="610" y="970">Restroom</text>
+  </g>
+
+  <!-- Entrance Box -->
+  <g id="entrance">
+    <rect class="room entrance-indicator" x="300" y="1060" width="200" height="80" rx="10" />
+    <text class="room-label" style="fill:white;" data-for="entrance" x="400" y="1105">Entrance</text>
+  </g>
+</svg>

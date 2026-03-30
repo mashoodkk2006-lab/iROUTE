@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect class="map-bg" x="0" y="0" width="800" height="1200" />
+  
+  <!-- Outer Building Outline -->
+  <rect class="map-corridor" x="20" y="20" width="760" height="1160" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4" />
+
+  <!-- Center Corridor -->
+  <rect x="340" y="80" width="120" height="1040" fill="#eaeff2" />
+
+  <!-- LEFT SIDE ROOMS -->
+  <g id="computer-lab">
+    <rect class="room" x="40" y="80" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="computer-lab" x="190" y="150">Computer Lab</text>
+  </g>
+  
+  <g id="programming-lab">
+    <rect class="room" x="40" y="240" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="programming-lab" x="190" y="310">Programming Lab</text>
+  </g>
+
+  <g id="aiml-lab">
+    <rect class="room" x="40" y="400" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="aiml-lab" x="190" y="470">AI/ML Lab</text>
+  </g>
+
+  <g id="electronics-lab">
+    <rect class="room" x="40" y="560" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="electronics-lab" x="190" y="630">Electronics Lab</text>
+  </g>
+
+  <!-- RIGHT SIDE ROOMS -->
+  <g id="hardware-lab">
+    <rect class="room" x="460" y="80" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="hardware-lab" x="610" y="150">Hardware Lab</text>
+  </g>
+
+  <g id="project-lab">
+    <rect class="room" x="460" y="240" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="project-lab" x="610" y="310">Project Lab</text>
+  </g>
+
+  <g id="iedc-room">
+    <rect class="room" x="460" y="400" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="iedc-room" x="610" y="470">IEDC Room</text>
+  </g>
+
+  <g id="server-room">
+    <rect class="room" x="460" y="560" width="300" height="150" rx="8" />
+    <text class="room-label" data-for="server-room" x="610" y="630">Server Room</text>
+  </g>
+
+  <!-- Stairs Box -->
+  <g id="stairs-f2">
+    <rect class="room" x="300" y="1060" width="200" height="80" rx="10" fill="#f1f5f9" />
+    <text class="room-label" data-for="stairs-f2" x="400" y="1105">Stairs</text>
+  </g>
+</svg>
